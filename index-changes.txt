@@ -1,0 +1,11 @@
+Add the following two lines to index.html:
+
+1. Immediately after:
+   <link rel="stylesheet" href="styles.css">
+   add:
+   <link rel="stylesheet" href="iptv-directory.css">
+
+2. Immediately after:
+   <script defer src="app.js"></script>
+   add:
+   <script defer src="iptv-directory.js"></script>
