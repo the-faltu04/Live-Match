@@ -250,3 +250,7 @@ h2 { margin: 12px 0 7px; font: 800 clamp(27px, 3.2vw, 36px)/1.12 'Manrope', sans
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+/* Fix: hide player placeholder when a stream is active */
+[hidden] {
+  display: none !important;
+}
