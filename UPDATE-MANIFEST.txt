@@ -1,0 +1,26 @@
+THE VISIONARY — MULTI-SOURCE DIRECTORY UPDATE
+Build date: 29 November 2026
+
+REPLACE AT REPOSITORY ROOT
+- index.html                 Cache-busts the directory script to v=3.
+- iptv-directory.js          Multi-source data loading, source filters, deduplication and alternate-feed selection.
+- README.md                  Current project documentation.
+
+ADD AT REPOSITORY ROOT
+- IPTV-SOURCES.md            Source inventory, audit notes and exclusions.
+- UPLOAD-GUIDE.md            GitHub upload and Firebase redeploy steps.
+
+UNCHANGED (KEEP EXISTING FILES)
+- app.js
+- channels.js
+- iptv-directory.css
+- styles.css
+- firebase.json
+- channel-manager.html
+- channel-manager.js
+- assets/ and any other project files
+
+Validation completed:
+- JavaScript syntax check (`node --check`).
+- Parser tests for country metadata, community exclusion, header-dependent feeds, DRM markers, adult filter and duplicate grouping.
+- HTML script/style reference check, including the iptv-directory.js?v=3 cache key.
